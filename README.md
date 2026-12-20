@@ -1,6 +1,6 @@
 # Discord Color Formatting — Complete Guide
 
-> Guide by **itsfizys** • Support Server: [discord.gg/aerox](https://discord.gg/aerox)
+> Guide by **shinoholic** • Support Server: [discord.gg/aerox](https://discord.gg/aerox)
 
 Discord doesn't have a built-in color picker for text, but there are two solid ways to get colored output from your bot: **ANSI escape codes** inside an `ansi` code block, and **syntax-highlighted code blocks** using specific language tags.
 
